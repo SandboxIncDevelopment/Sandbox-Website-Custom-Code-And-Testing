@@ -1,0 +1,105 @@
+{
+  "site": "sb-website-2024-test.webflow.io",
+  "baseURL": "https://sb-website-2024-test.webflow.io",
+  "date": "2026-11-30",
+  "runUrl": "https://github.com/SandboxIncDevelopment/Sandbox-Website-Custom-Code-And-Testing/actions/runs/46489429860",
+  "baselineCommit": "4159bf260b6e006a1925b4afbeca8274b6520bca",
+  "totals": {
+    "passed": 63,
+    "failed": 5,
+    "passedOnRetry": 0,
+    "skipped": 6,
+    "differences": 5,
+    "pagesWithDifferences": 2
+  },
+  "differences": [
+    {
+      "page": "about",
+      "size": "desktop",
+      "check": "behaviour",
+      "detail": "2 lines no longer present, 2 new.",
+      "actualFile": "data/desktop/about-behaviour-actual.json",
+      "baseline": "https://github.com/SandboxIncDevelopment/Sandbox-Website-Custom-Code-And-Testing/blob/4159bf260b6e006a1925b4afbeca8274b6520bca/baseline/desktop/about-behaviour.json",
+      "lines": [
+        "- \"total\": 26,",
+        "- \"revealed\": 26",
+        "+ \"total\": 27,",
+        "+ \"revealed\": 27"
+      ]
+    },
+    {
+      "page": "about",
+      "size": "mobile",
+      "check": "behaviour",
+      "detail": "2 lines no longer present, 2 new.",
+      "actualFile": "data/mobile/about-behaviour-actual.json",
+      "baseline": "https://github.com/SandboxIncDevelopment/Sandbox-Website-Custom-Code-And-Testing/blob/4159bf260b6e006a1925b4afbeca8274b6520bca/baseline/mobile/about-behaviour.json",
+      "lines": [
+        "- \"total\": 26,",
+        "- \"revealed\": 26",
+        "+ \"total\": 27,",
+        "+ \"revealed\": 27"
+      ]
+    },
+    {
+      "page": "about",
+      "size": "mobile",
+      "check": "screenshot",
+      "detail": "The page looks different from the baseline screenshot.",
+      "diffImage": "images/mobile/about-diff.png",
+      "actualImage": "images/mobile/about-actual.png",
+      "baseline": "https://github.com/SandboxIncDevelopment/Sandbox-Website-Custom-Code-And-Testing/blob/4159bf260b6e006a1925b4afbeca8274b6520bca/baseline/mobile/about.png"
+    },
+    {
+      "page": "careers",
+      "size": "desktop",
+      "check": "screenshot",
+      "detail": "The page looks different from the baseline screenshot.",
+      "diffImage": "images/desktop/careers-diff.png",
+      "actualImage": "images/desktop/careers-actual.png",
+      "baseline": "https://github.com/SandboxIncDevelopment/Sandbox-Website-Custom-Code-And-Testing/blob/4159bf260b6e006a1925b4afbeca8274b6520bca/baseline/desktop/careers.png"
+    },
+    {
+      "page": "careers",
+      "size": "mobile",
+      "check": "screenshot",
+      "detail": "The page looks different from the baseline screenshot.",
+      "diffImage": "images/mobile/careers-diff.png",
+      "actualImage": "images/mobile/careers-actual.png",
+      "baseline": "https://github.com/SandboxIncDevelopment/Sandbox-Website-Custom-Code-And-Testing/blob/4159bf260b6e006a1925b4afbeca8274b6520bca/baseline/mobile/careers.png"
+    }
+  ],
+  "passedOnRetry": [],
+  "skipped": [
+    {
+      "page": "",
+      "size": "desktop",
+      "check": "rotating-word carousel keeps moving"
+    },
+    {
+      "page": "",
+      "size": "mobile",
+      "check": "rotating-word carousel keeps moving"
+    },
+    {
+      "page": "",
+      "size": "mobile",
+      "check": "history timeline scrolls when dragged"
+    },
+    {
+      "page": "",
+      "size": "mobile",
+      "check": "physics bubbles are drawn"
+    },
+    {
+      "page": "",
+      "size": "desktop",
+      "check": "job postings list scrolls when dragged"
+    },
+    {
+      "page": "",
+      "size": "mobile",
+      "check": "job postings list scrolls when dragged"
+    }
+  ]
+}
