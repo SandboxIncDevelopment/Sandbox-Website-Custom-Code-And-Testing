@@ -1,6 +1,6 @@
 # Accessibility audit: sb-website-2024-test.webflow.io
 
-Run 2026-11-20 against https://sb-website-2024-test.webflow.io. 13 pages, at desktop and mobile sizes.
+Run 2026-11-30 against https://sb-website-2024-test.webflow.io. 13 pages, at desktop and mobile sizes.
 
 This report is produced by automated checks. They find a share of real problems, not all of them: a screen reader pass and a human review of alt text, link wording and motion are still needed.
 
@@ -111,7 +111,7 @@ Focusable elements smaller than 24 by 24 CSS pixels (WCAG 2.5.8).
 | Skip link moves keyboard focus past the navigation | / | desktop | works | {"afterEnter":{"focused":"main#main.","inMain":true,"inNav":false},"afterTab":{"focused":"a.paragraph---l","inMain":false,"inNav":false}} |
 | Accordion toggles with Enter | /careers | desktop | works | Focus an accordion heading and press the key. |
 | Accordion toggles with Space | /careers | desktop | works | Focus an accordion heading and press the key. |
-| Accordion announces open/closed state (aria-expanded) | /careers | desktop | works | {"role":"button","tabindex":"0","expanded":"false","controls":"jjOrmO7V6idLxXxsAbM6c"} |
+| Accordion announces open/closed state (aria-expanded) | /careers | desktop | works | {"role":"button","tabindex":"0","expanded":"false","controls":"QXFADWEaT9BIHQHwUoC95"} |
 | Portfolio tab switches with Enter | /portfolio | desktop | works | Focus the second tab and press Enter. |
 | Portfolio tabs announce which one is selected | /portfolio | desktop | works | {"tag":"A","role":null,"selected":null,"pressed":null,"current":"true"} |
 | Portfolio filter options can receive keyboard focus | /portfolio?tab=service | desktop | does not work | Checks the first service filter input. |
@@ -121,7 +121,7 @@ Focusable elements smaller than 24 by 24 CSS pixels (WCAG 2.5.8).
 | Skip link moves keyboard focus past the navigation | / | mobile | works | {"afterEnter":{"focused":"main#main.","inMain":true,"inNav":false},"afterTab":{"focused":"a.paragraph---l","inMain":false,"inNav":false}} |
 | Accordion toggles with Enter | /careers | mobile | works | Focus an accordion heading and press the key. |
 | Accordion toggles with Space | /careers | mobile | works | Focus an accordion heading and press the key. |
-| Accordion announces open/closed state (aria-expanded) | /careers | mobile | works | {"role":"button","tabindex":"0","expanded":"false","controls":"m4UofuSVtkWYdB5e_qWN0"} |
+| Accordion announces open/closed state (aria-expanded) | /careers | mobile | works | {"role":"button","tabindex":"0","expanded":"false","controls":"l7nNYjXx_oYSaqoUK35Jt"} |
 | Portfolio tab switches with Enter | /portfolio | mobile | works | Focus the second tab and press Enter. |
 | Portfolio tabs announce which one is selected | /portfolio | mobile | works | {"tag":"A","role":null,"selected":null,"pressed":null,"current":"true"} |
 | Portfolio filter options can receive keyboard focus | /portfolio?tab=service | mobile | does not work | Checks the first service filter input. |
